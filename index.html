@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz San Valentín ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #4a1c1c;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.4em;
+    }
+    section {
+      background: rgba(255,255,255,0.85);
+      margin: 20px auto;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 800px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    h2 {
+      color: #c0392b;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      object-fit: cover;
+    }
+    .heart {
+      font-size: 2em;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    .btn-valentin {
+      margin: 40px auto;
+      padding: 25px 40px;
+      font-size: 2em;
+      background: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn-valentin:hover {
+      background: #c0392b;
+      transform: scale(1.1);
+    }
+
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 999;
+    }
+    .heart-float, .rose-float {
+      position: absolute;
+      bottom: -40px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.9;
+    }
+    .heart-float { font-size: 2em; }
+    .rose-float { font-size: 2.2em; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-120vh) scale(1.4); opacity: 0; }
+    }
+
+    .brillo {
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff9a9e, 0 0 20px #fad0c4; }
+      to { text-shadow: 0 0 25px #e74c3c, 0 0 40px #ff9a9e; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MÚSICA ROMÁNTICA SUAVE (SE ACTIVA AL PRESIONAR) -->
+  <audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+
+  <header>
+    <h1>Para la Luz de mis ojos ✨</h1>
+    <p><strong>Mi bella Tali</strong></p>
+    <div class="heart">💖</div>
+  </header>
+
+  <section>
+    <h2>Mi Valioso Amor 💌</h2>
+    <p>
+      Efesios 5:25: "Esposos, amen a sus esposas, así como Cristo amó a la iglesia y se entregó por ella"
+      quiero empezar recordandote lo muy valiosa que eres para mi y la grandiosa promesa que Dios nos dio,
+      aunque aveces soy torpe, aunque tengo errores,aunque no soy perfecto...
+      mi amor por ti se perfecciona con el pasar de tiempo, no solo tengo una vida para amarte a ti y solo a ti :3
+      tengo una eternidad para disfrutarla ambos en el mismo sentir, eres siempre mi princesa te amo tanto no puedo solo decir
+      "Desde que llegaste a mi vida, todo tiene más color, me he sentido de una manera en cuanto las palabras no pueden explicar.." 
+      pq eso no define nada absolutamente en comparaciòn a todo lo que mi corazon mi alma , mi cuerpo y mi mente siente por ti.
+      Tu bella silueta , tu bella sonrisa , tus ojitos chinos y brillantes cual foco en medio de la nada para los GRANDES BUQUES,
+      eso es tu presencia es tu gran valor que con solo existir para mi me llena de arcoiris todos los dias de mi vida, aun en los
+      peores momentos has ese derroche de amor y tranquilidad, eso es lo que causas en mi ... 
+      Solo anhelo proteger tu corazon, cuidarte y dejar guiarnos ambos por la Misericordia 
+      de Nuestro DIOS TE AMO DE LA MANERA TAN PURA Y TAN REAL... REALMENTE MI CIELO Gracias por ser mi compañera, mi alegría y mi lugar seguro 
+      aun cuando te digo que no lo eres haciendo el fuerte. Este pequeño sitio es solo una muestra de todo lo que siento por ti y las ganas 
+      que le metere a esta sorpresita jejeje...
+    </p>
+  </section>
+
+  <section>
+    <h2>El Inicio de Nuestra Historia 📖</h2>
+    <p>
+      Aun recuerdo como los planes de Dios son perfectos , como algo tan "insignificante y normal " logro darnos ese incentivo
+      al inicio de toda esta grandiosa historia , como lo es una pasada de un buzo mi amor lindo eso jamas no olvidaremos recuerdo el inicio 
+      de toodoo cuandoo litt me ibas a decir q sea tu novio pero tu jurabas que " era el unico q no lo sabia " JAJAJJA TE AMOO AMOR MIOO ME DA GUSTO
+      me da ternura y muchisisisma nostalgia recordar eso , tu en base al tiempo has ido recolectando perlitas que se evolucionan cada dia mas en conjunto
+      al tiempo que pasamos, recuerdo las pedidas de abrazos que me decias " dame un abrazo por esto " ajjajja y yo claroo como di a notar q "no me gustabas"
+      accedia facilmente , asi tmb como recuerdo lo de Bruce JAJAJJAJAJ eso no lo olvidare jamass!!! pero todas esas partes son un fragmento importantisismo de nuestro 
+      crecimiento como pareja, como personas y conocernos dia a dia, netamente agradezco a Dios haberme permitido estar a tu lado en cada etapa desde chiquitos,
+      cuando alguien dudaba que ibamos a durar JAJJAJA ayy amor... creeme q me satisface tenerte como mi novia , como mi futura esposa , como un TODO para mi ... espero 
+      de corazon amor que ud le guste este regalito mi amor bello... si de vrd pongo cada parte de nuestra historia no alcanzaria en esta pagina pq me lo limita pero mi amor por ti
+es tan grande que las palabras no describen.... TODO LO Q DIOS ME DIO PARA DARTELO A TI :4
+    </p>
+  </section>
+
+  <section>
+    <h2>Nosotros en una caricatura bb 📸</h2>
+    <div class="gallery">
+     <div class="gallery">
+  <img src="caricatura1.png.png" alt="Nosotros 1">
+  <img src="caricatura2.png.png" alt="Nosotros 2">
+
+</div>
+
+    </div>
+  </section>
+
+<section>
+    <h2>FECHAS QUE MARCARON MI VIDA <3 </h2>
+    <div class="gallery">
+     <div class="gallery">
+  <img src="foto1.jpeg.jpeg" alt="Nosotros 1">
+  <img src="foto2.jpeg.jpeg" alt="Nosotros 2">
+  <img src="foto3.jpeg.jpeg" alt="Nosotros 3">
+  <img src="foto4.jpeg.jpeg" alt="Nosotros 4">
+  <img src="foto5.jpeg.jpeg" alt="Nosotros 5">
+  <img src="foto6.jpeg.jpeg" alt="Nosotros 6">
+  <img src="foto7.jpeg.jpeg" alt="Nosotros 7">
+
+</div>
+
+</div>
+  </section>
+
+  <section>
+    <h2>Promesa 💍</h2>
+    <p>
+      Con la Bendicion de Dios prometo cuidarte , amarte , valor tu esfuerzo , estar en tus luchas , reir cuando tu rias , llorar cuando llores , cuando estes bajoneada ser tu payasito para hacerte
+      reir , cuando estes cansada ser tu soporte para que estes cuidada y comoda , cuando estes enoja ser tu sedante a puros abrazos , cuidar 
+      ese corazon precioso que Dios me brindo a mi y solo a mi... ERES LO MEJOR QUE ME HA PASADO Y ESTA ES UNA PEQUEÑISISISIMA MUESTRA QUE ME ENCANTA DARTE UNOS DETALLES UNICOS 
+    COMOOO TUU BB AYAYYA ME ENCANTASSS :3 TE AMOOOOO QUIERESS SER MI SAN VALENTIN ; MIII TODOO ABSOLUTAMENTEEE TODOOO JAHSJFHA MUAKSS PRECIOSA JAMAS SERAS ESPECTADORA :3
+    </p>
+  </section>
+
+  <section>
+    <h2>💘 Una pregunta muy importante 💘</h2>
+    <button class="btn-valentin" onclick="activarAmor()">
+      ¿QUIERES SER MI SAN VALENTÍN?
+    </button>
+    <div id="final" class="brillo" style="display:none; margin-top:30px; font-size:1.8em; color:#c0392b;">
+      <p><strong>TE AMO HASTA QUE DIOS NOS LO PERMITA!!</strong></p>
+      <p>Tu niño Angelito que te ama muchisisiismo ❤️</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Hecho con todo mi amor para ti mi princesa ❤️</p>
+    <p>Recuerdo 2026 :3 </p>
+  </footer>
+
+  <div class="hearts" id="hearts"></div>
+
+  <script>
+    let animacionIniciada = false;
+
+    function activarAmor() {
+      if (animacionIniciada) return;
+      animacionIniciada = true;
+
+      // Mostrar mensaje final
+      document.getElementById('final').style.display = 'block';
+
+      // Activar música
+    
+        const musica = document.getElementById('musica');
+        musica.play();
+
+      // Corazones y rosas infinitos
+      const container = document.getElementById('hearts');
+      setInterval(() => {
+        const heart = document.createElement('div');
+        heart.className = 'heart-float';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.innerHTML = '💖';
+        container.appendChild(heart);
+        setTimeout(() => heart.remove(), 8000);
+
+        const rose = document.createElement('div');
+        rose.className = 'rose-float';
+        rose.style.left = Math.random() * 100 + 'vw';
+        rose.innerHTML = '🌹';
+        container.appendChild(rose);
+        setTimeout(() => rose.remove(), 9000);
+      }, 600);
+    }
+  </script>
+</body>
+</html>
+
